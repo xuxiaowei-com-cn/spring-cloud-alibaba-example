@@ -25,6 +25,9 @@ updates:
       timezone: "Asia/Shanghai"
     ignore:
       - dependency-name: org.apache.maven:apache-maven
+      - dependency-name: org.springframework.boot:spring-boot-starter-parent
+        versions:
+          - ">= 4.2"
       - dependency-name: org.springframework.cloud:spring-cloud-dependencies
         versions:
           - ">= 2026.0"
