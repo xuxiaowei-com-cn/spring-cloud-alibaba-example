@@ -25,6 +25,12 @@ updates:
       timezone: "Asia/Shanghai"
     ignore:
       - dependency-name: org.apache.maven:apache-maven
+      - dependency-name: org.springframework.cloud:spring-cloud-dependencies
+        versions:
+          - ">= 2026.0"
+      - dependency-name: com.alibaba.cloud:spring-cloud-alibaba-dependencies
+        versions:
+          - ">= 2026.0"
 
   - package-ecosystem: "maven" # See documentation for possible values
     directory: "/spring-cloud-2025.0.x" # Location of package manifests
